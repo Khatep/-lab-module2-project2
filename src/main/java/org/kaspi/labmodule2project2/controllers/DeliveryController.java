@@ -16,13 +16,13 @@ public class DeliveryController {
     private final DeliveryService deliveryService;
     protected static final String PATH = "api/v1/delivery";
 
-    @GetMapping("/{id}")
+    @GetMapping("/{productId}")
     public ResponseEntity<DeliveryDto> getDeliveryById(@PathVariable Long id) {
         return ResponseEntity.ok(deliveryService.getById(id));
     }
 
     @PostMapping
-    public ResponseEntity<Void> createDelivery(DeliveryDto createDeliveryDto) {
+    public ResponseEntity<Void> createDelivery(@RequestBody DeliveryDto createDeliveryDto) {
         Long id = deliveryService.createDelivery(createDeliveryDto);
         return ResponseEntity
                 .created(URI.create(PATH + "/" + id))

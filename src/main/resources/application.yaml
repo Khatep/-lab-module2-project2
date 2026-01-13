@@ -11,7 +11,7 @@ spring:
 
   jpa:
     hibernate:
-      ddl-auto: create  #create validate
+      ddl-auto: validate  #create validate
     show-sql: true
     open-in-view: false
 
