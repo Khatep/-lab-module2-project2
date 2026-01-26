@@ -4,8 +4,8 @@ spring:
 
   #??? .env
   datasource:
-    url: jdbc:postgresql://localhost:5432/kaspi_lab
-    username: postgres
+    url: jdbc:postgresql://localhost:5432/kaspi-lab
+    username: khatep
     password: postgres
     driver-class-name: org.postgresql.Driver
 

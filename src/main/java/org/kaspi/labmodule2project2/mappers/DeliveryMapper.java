@@ -15,7 +15,8 @@ public class DeliveryMapper {
 
         return new DeliveryDto(
                 delivery.getId(),
-                delivery.getAddress()
+                delivery.getAddress(),
+                delivery.getStatus()
         );
     }
 

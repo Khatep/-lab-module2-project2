@@ -3,6 +3,7 @@ package org.kaspi.labmodule2project2.domain.models;
 import jakarta.persistence.*;
 import lombok.*;
 import lombok.experimental.FieldDefaults;
+import org.kaspi.labmodule2project2.domain.enums.DeliveryStatus;
 
 @Entity
 @Getter
@@ -24,4 +25,7 @@ public class Delivery {
 
     @Column(name = "address")
     String address;
+
+    @Column(name = "status")
+    DeliveryStatus status;
 }

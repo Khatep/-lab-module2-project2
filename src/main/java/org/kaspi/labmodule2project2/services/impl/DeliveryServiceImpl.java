@@ -23,7 +23,7 @@ public class DeliveryServiceImpl implements DeliveryService {
 
     @Override
     public Long createDelivery(DeliveryDto createDeliveryDto) {
-        System.out.println("Delivery DTO productId: " + createDeliveryDto.productId());
+        log.info("Delivery DTO productId: {}", createDeliveryDto.productId());
 
         Product product = productRepository.findById(createDeliveryDto.productId())
                 .orElseThrow(() -> new ProductNotFoundException("Product not found with id " + createDeliveryDto.productId()));
@@ -31,6 +31,7 @@ public class DeliveryServiceImpl implements DeliveryService {
         Delivery delivery = Delivery.builder()
                 .address(createDeliveryDto.address())
                 .product(product)
+                .status(createDeliveryDto.status())
                 .build();
 
 
