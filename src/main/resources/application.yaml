@@ -1,7 +1,4 @@
 spring:
-  redis:
-    host: localhost
-    port: 6379
   application:
     name: lab-module2-project2
 
@@ -13,7 +10,6 @@ spring:
     driver-class-name: org.postgresql.Driver
 
   jpa:
-    database-platform: org.hibernate.dialect.PostgreSQLDialect
     hibernate:
       ddl-auto: validate  #create validate
     show-sql: true
